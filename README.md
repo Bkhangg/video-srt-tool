@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/icon.png" width="112" alt="Video SRT Tool icon" />
+</p>
+
 # Video SRT Tool
 
 An Android app for working with video subtitles on the phone: take subtitles out of a video,
